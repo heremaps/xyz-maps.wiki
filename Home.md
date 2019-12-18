@@ -1,1 +1,2 @@
-Welcome to the xyz-editor wiki!
+#Guides
+[Getting Started](./Getting-Started)

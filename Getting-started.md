@@ -50,7 +50,7 @@ make all of it happen yourself.
 4. Initialize the Map with Layer config and define the starting location
 ```javascript
   // setup the Map Display
-  window.display = new  here.xyz.maps.Map( document.getElementById("map"), {
+ display = new here.xyz.maps.Map( document.getElementById("map"), {
       zoomLevel : 17,
       center: {
           longitude: -117.15406, latitude: 32.72966
